@@ -34,7 +34,7 @@ make
 
 4. Результат
 
-    ![img](result\result.png)
+    ![img](result/result.png)
     
     Вывод отчета
 
@@ -42,6 +42,6 @@ make
 ```bash
 make test
 ```
- ![img](result\test.png)
+ ![img](result/test.png)
     
     Результат тестов
